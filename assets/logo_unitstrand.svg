@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" width="560" height="150">
+  <defs>
+    <linearGradient id="strandA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f8f9d"/>
+      <stop offset="100%" stop-color="#1b4e68"/>
+    </linearGradient>
+    <linearGradient id="strandB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8a33d"/>
+      <stop offset="100%" stop-color="#c9742a"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,5)">
+  <g id="icon">
+    <line x1="72.97" y1="16" x2="37.03" y2="16" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+<line x1="41.12" y1="28" x2="68.88" y2="28" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+<line x1="38.92" y1="40" x2="71.08" y2="40" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+<line x1="71.08" y1="52" x2="38.92" y2="52" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+<line x1="68.88" y1="64" x2="41.12" y2="64" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+<line x1="37.03" y1="76" x2="72.97" y2="76" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+<line x1="46.02" y1="88" x2="63.98" y2="88" stroke="#9fb4c7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 76.54,10.0 L 76.99,11.25 L 76.8,12.5 L 75.97,13.75 L 74.53,15.0 L 72.53,16.25 L 70.02,17.5 L 67.07,18.75 L 63.76,20.0 L 60.21,21.25 L 56.5,22.5 L 52.75,23.75 L 49.06,25.0 L 45.55,26.25 L 42.31,27.5 L 39.44,28.75 L 37.03,30.0 L 35.13,31.25 L 33.82,32.5 L 33.12,33.75 L 33.05,35.0 L 33.63,36.25 L 34.82,37.5 L 36.6,38.75 L 38.92,40.0 L 41.71,41.25 L 44.88,42.5 L 48.34,43.75 L 52.0,45.0 L 55.75,46.25 L 59.48,47.5 L 63.07,48.75 L 66.43,50.0 L 69.46,51.25 L 72.07,52.5 L 74.18,53.75 L 75.73,55.0 L 76.68,56.25 L 77.0,57.5 L 76.68,58.75 L 75.73,60.0 L 74.18,61.25 L 72.07,62.5 L 69.46,63.75 L 66.43,65.0 L 63.07,66.25 L 59.48,67.5 L 55.75,68.75 L 52.0,70.0 L 48.34,71.25 L 44.88,72.5 L 41.71,73.75 L 38.92,75.0 L 36.6,76.25 L 34.82,77.5 L 33.63,78.75 L 33.05,80.0 L 33.12,81.25 L 34.19,82.5 L 36.37,83.75 L 38.95,85.0 L 41.8,86.25 L 44.81,87.5 L 47.83,88.75 L 50.76,90.0 L 53.49,91.25 L 55.94,92.5 L 58.02,93.75 L 59.7,95.0 L 60.93,96.25 L 61.7,97.5 L 62.04,98.75 L 61.98,100.0 L 61.55,101.25 L 60.84,102.5 L 59.91,103.75 L 58.85,105.0 L 57.74,106.25 L 56.68,107.5 L 55.74,108.75 L 55.0,110.0" fill="none" stroke="url(#strandA)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 33.46,10.0 L 33.01,11.25 L 33.2,12.5 L 34.03,13.75 L 35.47,15.0 L 37.47,16.25 L 39.98,17.5 L 42.93,18.75 L 46.24,20.0 L 49.79,21.25 L 53.5,22.5 L 57.25,23.75 L 60.94,25.0 L 64.45,26.25 L 67.69,27.5 L 70.56,28.75 L 72.97,30.0 L 74.87,31.25 L 76.18,32.5 L 76.88,33.75 L 76.95,35.0 L 76.37,36.25 L 75.18,37.5 L 73.4,38.75 L 71.08,40.0 L 68.29,41.25 L 65.12,42.5 L 61.66,43.75 L 58.0,45.0 L 54.25,46.25 L 50.52,47.5 L 46.93,48.75 L 43.57,50.0 L 40.54,51.25 L 37.93,52.5 L 35.82,53.75 L 34.27,55.0 L 33.32,56.25 L 33.0,57.5 L 33.32,58.75 L 34.27,60.0 L 35.82,61.25 L 37.93,62.5 L 40.54,63.75 L 43.57,65.0 L 46.93,66.25 L 50.52,67.5 L 54.25,68.75 L 58.0,70.0 L 61.66,71.25 L 65.12,72.5 L 68.29,73.75 L 71.08,75.0 L 73.4,76.25 L 75.18,77.5 L 76.37,78.75 L 76.95,80.0 L 76.88,81.25 L 75.81,82.5 L 73.63,83.75 L 71.05,85.0 L 68.2,86.25 L 65.19,87.5 L 62.17,88.75 L 59.24,90.0 L 56.51,91.25 L 54.06,92.5 L 51.98,93.75 L 50.3,95.0 L 49.07,96.25 L 48.3,97.5 L 47.96,98.75 L 48.02,100.0 L 48.45,101.25 L 49.16,102.5 L 50.09,103.75 L 51.15,105.0 L 52.26,106.25 L 53.32,107.5 L 54.26,108.75 L 55.0,110.0" fill="none" stroke="url(#strandB)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="39.00" y1="126" x2="71.00" y2="126" stroke="#1b4e68" stroke-width="5" stroke-linecap="round"/>
+    <line x1="39.00" y1="135" x2="71.00" y2="135" stroke="#c9742a" stroke-width="5" stroke-linecap="round"/>
+  </g></g>
+  <text x="130" y="78" font-family="Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" fill="#1b4e68" letter-spacing="0.5">Unitstrand</text>
+  <text x="131" y="102" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#5c7d92" letter-spacing="1.5">UNIT-TRUE FORMULAS, EVOLVED</text>
+</svg>
