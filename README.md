@@ -1,6 +1,6 @@
 # Unitstrand
 
-<p align="center"><img src="assets/logo_unitstrand.png" alt="Unitstrand" width="460"></p>
+<p align="center"><img src="assets/logo_unitstrand.png" alt="Unitstrand" width="400"></p>
 
 **Unit-aware symbolic regression: evolve closed-form equations whose
 physical units actually work out.**
